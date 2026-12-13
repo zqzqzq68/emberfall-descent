@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Descent — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud" class="hidden">
+    <div class="hud-left">
+      <span id="hud-hero" class="hud-chip hero-chip"></span>
+      <span id="hud-hp" class="hud-chip"></span>
+      <span id="hud-gold" class="hud-chip"></span>
+      <span id="hud-floor" class="hud-chip"></span>
+    </div>
+    <div id="hud-relics" class="hud-relics"></div>
+    <div class="hud-right">
+      <button id="btn-deck" class="hud-btn" type="button">Deck <span id="hud-deck-count"></span></button>
+      <button id="btn-help" class="hud-btn" type="button">How to play</button>
+    </div>
+  </header>
+  <main id="screen"></main>
+  <div id="overlay" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
